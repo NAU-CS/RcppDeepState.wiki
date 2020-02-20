@@ -1,13 +1,10 @@
 TEST(Random_Set, Ranges) {
-
-
 int number[] = DeepState_UIntInRange(0, num_elements-1)
-TEST(Runlength, EncodeDecode) {
   char* str_randval ;
  OneOf(
-	    [&] {
-                 str_randval = malloc(MAX_STR_LEN);
-	         str_randval = DeepState_CStrUpToLen(MAX_STR_LEN,"abcdef0123456789");
+    [&] {
+                str_randval = malloc(MAX_STR_LEN);
+                str_randval = DeepState_CStrUpToLen(MAX_STR_LEN,"abcdef0123456789");
 	      },
 	    [&] 
             {
